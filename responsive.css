@@ -1,0 +1,13 @@
+@media (max-width: 768px) {
+    #counter h2 {
+        font-size: 32px;
+    }
+    #counter input {
+        width: 150px;
+        font-size: 18px;
+    }
+    #counter button {
+        padding: 8px 16px;
+        font-size: 18px;
+    }
+}
